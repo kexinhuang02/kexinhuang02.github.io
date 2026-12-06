@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1b263b"/>
+      <stop offset="100%" stop-color="#0e1624"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#dcc7a1" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#b59b72" stop-opacity="0.38"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#bg)"/>
+  <rect x="3.5" y="3.5" width="57" height="57" rx="10.5" fill="none" stroke="url(#rim)" stroke-width="1.35"/>
+  <g fill="#f5f1e8">
+    <!-- K -->
+    <path d="M10.4 16 H19.6 V17.8 Q17.3 18.1 17.3 20.1 V30.5 L24.8 19.6 Q25.6 18.2 23.2 17.8 V16 H31.0 V17.8 Q29.1 18.1 27.9 19.8 L21.4 29.0 L29.2 44.2 Q30.1 45.9 31.5 46.2 V48 H22.8 V46.2 Q24.9 45.8 24.0 44.2 L18.7 33.7 L17.3 35.6 V43.9 Q17.3 45.9 19.6 46.2 V48 H10.4 V46.2 Q12.6 45.9 12.6 43.9 V20.1 Q12.6 18.1 10.4 17.8 Z"/>
+    <!-- H -->
+    <path d="M32.9 16 H41.9 V17.8 Q39.9 18.1 39.9 20.1 V29.9 H47.1 V20.1 Q47.1 18.1 45.1 17.8 V16 H54.0 V17.8 Q51.8 18.1 51.8 20.1 V43.9 Q51.8 45.9 54.0 46.2 V48 H45.1 V46.2 Q47.1 45.9 47.1 43.9 V33.1 H39.9 V43.9 Q39.9 45.9 41.9 46.2 V48 H32.9 V46.2 Q35.1 45.9 35.1 43.9 V20.1 Q35.1 18.1 32.9 17.8 Z"/>
+  </g>
+</svg>
